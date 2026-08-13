@@ -1,0 +1,80 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background-color: #ffffff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* Khung bàn phím tổng thể màu xám nhạt */
+.keyboard-container {
+  background-color: #ebebeb;
+  padding: 20px;
+  border-radius: 8px;
+  width: 100%;
+  max-width: 550px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+/* Ô Textarea nhập liệu */
+#output {
+  width: 100%;
+  height: 50px;
+  padding: 10px 14px;
+  font-size: 18px;
+  border: 1px solid #d0d0d0;
+  border-radius: 6px;
+  outline: none;
+  resize: none;
+  margin-bottom: 20px;
+  background-color: #ffffff;
+  color: #333;
+}
+
+#output::placeholder {
+  color: #a0a0a0;
+}
+
+/* Chia lưới 10 cột cho phím bấm */
+.keyboard-grid {
+  display: grid;
+  grid-template-columns: repeat(10, 1fr);
+  gap: 8px;
+}
+
+/* Style chung cho các nút phím */
+.key {
+  background-color: #007bff;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  padding: 12px 0;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.15s ease, transform 0.1s ease;
+}
+
+.key:hover {
+  background-color: #0056b3;
+}
+
+.key:active {
+  transform: scale(0.95);
+}
+
+/* Phím Xóa màu đỏ đặc trưng */
+.btn-delete {
+  background-color: #dc3545;
+}
+
+.btn-delete:hover {
+  background-color: #bd2130;
+}
